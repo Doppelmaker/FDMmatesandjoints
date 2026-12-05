@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "FDMmatesandjoints"
+version = "0.1.0"
+description = "Printable joints and fits for FDM 3D printing: pins, teardrop holes, snap and catch pins, detent sockets, slides, and the calibration coupons behind them."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["manifold3d>=2.4", "numpy>=1.24"]
+keywords = ["3d-printing", "fdm", "cad", "joints", "manifold3d"]
+
+[project.optional-dependencies]
+labels = ["matplotlib>=3.7"]
+dev = ["pytest>=7", "matplotlib>=3.7"]
+
+[project.scripts]
+fdm-coupons = "fdmmatesandjoints.coupons:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/fdmmatesandjoints"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
