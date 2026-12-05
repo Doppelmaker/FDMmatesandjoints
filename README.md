@@ -1,6 +1,6 @@
 # FDMmatesandjoints
 
-Printable joints for FDM 3D printing, as Python on top of
+Printable mates and joints for FDM 3D printing, as Python on top of
 [manifold3d](https://github.com/elalish/manifold): pins, teardrop holes, snap pins,
 removable catch pins, detent sockets and straight dovetail slides. It also includes the
 calibration coupons that produced their fit numbers.
@@ -10,14 +10,14 @@ evidence in [docs/EXPERIMENTS.md](docs/EXPERIMENTS.md)):
 
 * Pins stay nominal; **holes carry the fit**, sized for how they lie on the bed.
 * Upright round hole for an octagon pin: **+0.10 mm**. Level hole: a **35° teardrop** at **+0.05 mm**.
-* Split snap pins: hole **+0.4 mm**. They are effectively permanent, so use them for pivots.
+* Split snap pins: hole **+0.4 mm**. These can be removed, but don't fall out unintentionally, and work great for pivots.
 * Never locate on 90° corners in the XY plane. Crush ribs are single-use. Tapers below
   the friction angle lock, so use straight slides with a pin.
 
 ## Install
 
 ```
-pip install "FDMmatesandjoints[labels] @ git+https://github.com/<you>/FDMmatesandjoints"
+pip install "FDMmatesandjoints[labels] @ git+https://github.com/Doppelmaker/FDMmatesandjoints"
 ```
 
 `labels` (matplotlib) engraves text on coupons. The library works without it.
